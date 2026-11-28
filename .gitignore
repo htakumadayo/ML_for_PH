@@ -4,6 +4,7 @@
 *.npz
 *.gz
 *-ubyte
-exercieses/Exercise_11/data/
-*.txt
+.vscode/
 
+# Exercise 11
+exercieses/Exercise_11/data/
