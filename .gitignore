@@ -2,9 +2,11 @@
 .ipynb_checkpoints/
 *.pdf
 *.npz
+*.npy
 *.gz
 *-ubyte
 .vscode/
+*.Identifier
 
 # Exercise 11
 exercieses/Exercise_11/data/
